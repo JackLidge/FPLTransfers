@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "FPLTransfers"
+version = "0.1"
+description = "A package which calculates optimum transfers for Fantasy Premier League"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Jack Lidgley" }]
+requires-python = ">=3.12"
+dependencies = [
+    "pandas",
+    "requests",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: Unix",
+]
+
+[project.urls]
+Homepage = "https://github.com/JackLidge/FPLTransfers"
+
+[tool.setuptools]
+packages = ["FPLTransfers"]
